@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "Taaruu — AI Engineering & Design Craft Suite",
+    "description": "Strict TypeScript, Feature-Sliced architecture, hardened HttpOnly auth, and sector-tuned UI design rules for Antigravity and Claude Code."
+  },
+  "starter": {
+    "eyebrow": "Built with Taaruu · v1.2.0",
+    "title": "Production frontend engineering, codified.",
+    "subtitle": "Modular Next.js App Router foundation initialized with Taaruu architectural scaffolds, strict Zod contracts, and bilingual EN/FR routing.",
+    "primaryCta": "Explore Documentation",
+    "secondaryCta": "Install CLI",
+    "doctorBadge": "Doctor Score: 100/100 (Grade A)"
+  },
+  "locale": {
+    "switchLabel": "Language"
+  }
+}

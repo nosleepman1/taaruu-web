@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "Taaruu — Suite d'Ingénierie & Design UI pour Agents IA",
+    "description": "TypeScript strict, architecture Feature-Sliced, authentification HttpOnly durcie et règles de design sectoriel pour Antigravity et Claude Code."
+  },
+  "starter": {
+    "eyebrow": "Propulsé par Taaruu · v1.2.0",
+    "title": "L'ingénierie frontend de production, codifiée.",
+    "subtitle": "Socle Next.js App Router initialisé avec les échafaudages Taaruu, des contrats Zod stricts et un routage bilingue EN/FR extensible.",
+    "primaryCta": "Explorer la documentation",
+    "secondaryCta": "Installer le CLI",
+    "doctorBadge": "Score Doctor : 100/100 (Grade A)"
+  },
+  "locale": {
+    "switchLabel": "Langue"
+  }
+}
