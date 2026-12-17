@@ -1,17 +1,176 @@
 {
   "meta": {
-    "title": "Taaruu — Suite d'Ingénierie & Design UI pour Agents IA",
-    "description": "TypeScript strict, architecture Feature-Sliced, authentification HttpOnly durcie et règles de design sectoriel pour Antigravity et Claude Code."
+    "title": "Taaruu — Suite d’Ingénierie & Design UI pour Agents IA",
+    "description": "TypeScript strict, modularité Feature-Sliced, authentification HttpOnly & SecureStore durcie et design sectoriel pour Antigravity et Claude Code."
   },
-  "starter": {
-    "eyebrow": "Propulsé par Taaruu · v1.2.0",
-    "title": "L'ingénierie frontend de production, codifiée.",
-    "subtitle": "Socle Next.js App Router initialisé avec les échafaudages Taaruu, des contrats Zod stricts et un routage bilingue EN/FR extensible.",
-    "primaryCta": "Explorer la documentation",
-    "secondaryCta": "Installer le CLI",
-    "doctorBadge": "Score Doctor : 100/100 (Grade A)"
+  "nav": {
+    "docs": "Docs",
+    "catalog": "Catalogue",
+    "playground": "Craft Lab",
+    "searchLabel": "Rechercher",
+    "searchAria": "Ouvrir la palette de recherche rapide",
+    "switchLocaleAria": "Changer de langue",
+    "toggleThemeAria": "Basculer le thème sombre ou clair",
+    "menuAria": "Ouvrir la navigation mobile"
   },
-  "locale": {
-    "switchLabel": "Langue"
+  "command": {
+    "dialogAria": "Recherche rapide",
+    "placeholder": "Rechercher une doc, un skill, un agent ou une page...",
+    "closeAria": "Fermer la recherche",
+    "empty": "Aucun résultat Taaruu ne correspond à votre recherche.",
+    "reset": "Réinitialiser",
+    "catalogTitle": "Catalogue Complet (12 Skills, 6 Agents, CLI)",
+    "playgroundTitle": "Laboratoire Interactif Doctor & UI"
+  },
+  "hero": {
+    "eyebrow": "Propulsé par Taaruu · v1.2.0 · Score Doctor 100/100",
+    "title": "L’ingénierie frontend de production, codifiée.",
+    "subtitle": "Installez des contrats TypeScript + Zod stricts, une architecture Feature-Sliced, une auth HttpOnly / SecureStore et un design d’adoption directement dans Antigravity et Claude Code.",
+    "installTabsAria": "Choisir la méthode d’installation",
+    "copiedToast": "Commande copiée dans le presse-papiers",
+    "primaryCta": "Lire la documentation",
+    "secondaryCta": "Ouvrir le Craft Lab"
+  },
+  "metrics": {
+    "skillsLabel": "Skills Spécialisés",
+    "skillsDetail": "React, Next.js App Router, Expo & Design",
+    "agentsLabel": "Agents Dédiés",
+    "agentsDetail": "Architect, Designer, UX Critic, Reviewer, Tester, Perf",
+    "hooksLabel": "Hooks de Garde",
+    "hooksDetail": "Contrôle PreToolUse DENY / ASK",
+    "templatesLabel": "Templates Zéro Any",
+    "templatesDetail": "Zod env, client HttpOnly, UI Tactile"
+  },
+  "doctorDemo": {
+    "eyebrow": "Contrôle en Temps Réel",
+    "title": "Bloquez la dette technique IA avant l’écriture.",
+    "subtitle": "Activez ci-dessous des défauts frontend fréquents pour observer les décisions des hooks PreToolUse et la note taaruu doctor.",
+    "fixAllButton": "Appliquer Taaruu",
+    "resetButton": "Simuler des défauts",
+    "togglePrompt": "Basculer les anomalies simulées",
+    "scorecardLabel": "Scorecard Taaruu Doctor",
+    "findingsCount": "anomalies actives",
+    "cleanTitle": "100/100 (Grade A) — Zéro anomalie détectée",
+    "cleanBody": "TypeScript strict, transport auth sécurisé, animations GPU tactiles et hygiène d’icônes vérifiés."
+  },
+  "pillars": {
+    "eyebrow": "Piliers d’Ingénierie & Design",
+    "title": "Conçu pour éliminer les interfaces IA génériques.",
+    "subtitle": "Chaque règle combine architecture logicielle rigoureuse et savoir-faire UI orienté adoption.",
+    "cards": {
+      "architecture": {
+        "title": "Feature-Sliced & Zod Strict",
+        "body": "Routes légères dans src/app/, domaines isolés dans src/features/<nom>/ et validation Zod à chaque frontière API, env et formulaire."
+      },
+      "auth": {
+        "title": "NestJS HttpOnly & SecureStore",
+        "body": "Verrouillage single-flight /auth/refresh avec cookies HttpOnly sur le web et expo-secure-store sur mobile. Zéro token en Zustand ou localStorage."
+      },
+      "design": {
+        "title": "Règle 60-30-10 & Loi de Jakob",
+        "body": "Un seul accent CTA focal, profondeur obsidienne, alignement cohérent, chiffres tabulaires, zéro emoji brut et jeu vectoriel unique Lucide / Phosphor."
+      },
+      "motion": {
+        "title": "Motion Emil Kowalski & Multi-Étapes",
+        "body": "Cmd+K en 0ms, retour tactile active:scale-[0.97], skeletons zéro CLS et passage multi-étapes automatique au-delà de 4 ou 6 champs."
+      }
+    }
+  },
+  "craftLab": {
+    "eyebrow": "Primitives Générées",
+    "title": "De vrais composants générés par Taaruu.",
+    "subtitle": "Échafaudés via taaruu scaffold ui et exécutés en direct sur cette plateforme avec zéro any et zéro CLS.",
+    "tactileTitle": "Retour Tactile & Skeletons",
+    "tactileSubtitle": "Testez la pression tactile, l’état de chargement et l’absence de décalage visuel",
+    "runAction": "Lancer une action",
+    "showSkeleton": "Voir le Skeleton",
+    "showLoaded": "Voir le contenu",
+    "loadedTitle": "Réponse Serveur Validée",
+    "loadedBody": "Contrat validé par Zod avec skeleton dimensionné garantissant un CLS égal à zéro.",
+    "socialAuthTitle": "Connexion OAuth Standardisée",
+    "toastAction": "Action tactile exécutée avec succès",
+    "wizardCardTitle": "Assistant MultiStepForm",
+    "wizardCardSubtitle": "Déclenché au-delà de 4 champs mobile ou 6 champs desktop",
+    "wizardSubmit": "Générer la commande",
+    "wizard": {
+      "step1Title": "Nom du module",
+      "step1Desc": "Définissez le slug de votre domaine Feature-Sliced.",
+      "projectLabel": "Slug du module",
+      "step2Title": "Stack cible",
+      "step2Desc": "Choisissez la parité web ou mobile.",
+      "step3Title": "Prêt à générer",
+      "step3Desc": "Exécutez votre workflow Taaruu CLI généré."
+    }
+  },
+  "stacks": {
+    "eyebrow": "Parité Multi-Stacks",
+    "title": "Un seul standard d’excellence web et mobile.",
+    "subtitle": "La détection automatique adapte les profils et templates à votre framework.",
+    "nextjs": {
+      "summary": "Patterns App Router prêts pour la prod : RSC par défaut, DAL server-only et Server Actions validées par Zod."
+    },
+    "react": {
+      "summary": "Architecture SPA Vite propre propulsée par TanStack Query Key Factories, Zustand et shadcn/ui."
+    },
+    "expo": {
+      "summary": "React Native offline-first avec sync MMKV + NetInfo, FlashList, Reanimated et SecureStore."
+    },
+    "ctaEyebrow": "Prêt en 30 secondes",
+    "ctaTitle": "Installez Taaruu globalement ou explorez chaque skill.",
+    "ctaBody": "Nos installeurs sans clonage configurent Antigravity et Claude Code proprement sans écraser votre configuration existante.",
+    "ctaPrimary": "Guide d’installation",
+    "ctaSecondary": "Parcourir le catalogue"
+  },
+  "catalog": {
+    "pageEyebrow": "Catalogue Complet v1.2.0",
+    "pageTitle": "Skills, Agents, Profils & CLI",
+    "pageSubtitle": "Explorez l’ensemble des skills, agents spécialisés, profils d’installation, hooks de garde et commandes CLI de Taaruu.",
+    "tabs": {
+      "skills": "Skills",
+      "agents": "Agents",
+      "profiles": "Profils & Hooks",
+      "cli": "CLI"
+    },
+    "allStacks": "Toutes stacks",
+    "searchPlaceholder": "Filtrer par nom, stack ou règle...",
+    "emptyFiltered": "Aucun skill ne correspond aux filtres actifs.",
+    "resetButton": "Réinitialiser"
+  },
+  "docs": {
+    "eyebrow": "Documentation",
+    "sidebarAria": "Navigation de la documentation",
+    "mobileMenuLabel": "Menu Documentation",
+    "tocTitle": "Sur cette page",
+    "browseCatalog": "Voir tout le catalogue",
+    "openPlayground": "Ouvrir le Craft Lab",
+    "paginationAria": "Navigation entre articles",
+    "previous": "Précédent",
+    "next": "Suivant"
+  },
+  "playgroundPage": {
+    "eyebrow": "Laboratoire Interactif",
+    "title": "Taaruu Doctor & UI Craft Lab",
+    "subtitle": "Testez les pénalités des hooks en direct, explorez les règles 100/100 et manipulez les primitives UI générées par Taaruu."
+  },
+  "footer": {
+    "tagline": "Suite modulaire d’Ingénierie IA et de Design UI pour Antigravity et Claude Code.",
+    "dogfoodBadge": "Auto-validé · taaruu doctor 100/100 (Grade A)",
+    "docsTitle": "Documentation",
+    "ecosystemTitle": "Écosystème",
+    "links": {
+      "gettingStarted": "Démarrage rapide",
+      "installation": "Installation",
+      "cli": "Référence CLI",
+      "designSystem": "Design Craft & Lois UX",
+      "catalog": "Catalogue complet",
+      "playground": "Laboratoire interactif"
+    },
+    "copyright": "Taaruu Open Source Suite · Licence MIT"
+  },
+  "notFound": {
+    "eyebrow": "404 — Page introuvable",
+    "title": "Cette page n’existe pas.",
+    "body": "La page de documentation ou l’itinéraire demandé est introuvable.",
+    "cta": "Retour à l’accueil"
   }
 }

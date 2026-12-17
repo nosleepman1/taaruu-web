@@ -10,7 +10,7 @@
   --secondary: #f4f4f5;
   --secondary-foreground: #18181b;
   --muted: #f4f4f5;
-  --muted-foreground: #71717a;
+  --muted-foreground: #52525b;
   --accent: #b88933;
   --accent-foreground: #fafafa;
   --destructive: #dc2626;
@@ -60,7 +60,15 @@
 }
 
 html {
+  scroll-behavior: smooth;
+}
+
+html.dark {
   color-scheme: dark;
+}
+
+html.light {
+  color-scheme: light;
 }
 
 body {
@@ -68,4 +76,24 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.taaruu-hero-glow {
+  background-image:
+    radial-gradient(65% 55% at 50% 0%, rgba(229, 192, 123, 0.14), transparent 70%),
+    radial-gradient(45% 45% at 85% 15%, rgba(245, 245, 247, 0.05), transparent 65%);
+}
+
+.taaruu-grid-bg {
+  background-size: 36px 36px;
+  background-image:
+    linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+  mask-image: radial-gradient(ellipse 75% 65% at 50% 20%, #000 35%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
