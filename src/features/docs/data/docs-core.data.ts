@@ -99,6 +99,17 @@ export const DOCS_CORE_PART_1: readonly DocArticle[] = [
         ],
       },
       {
+        id: 'npm-npx',
+        title: { en: 'Official npm Package (npx / Global)', fr: 'Package officiel npm (npx / Global)' },
+        blocks: [
+          {
+            type: 'code',
+            label: 'npm / npx',
+            code: 'npx taaruu doctor .\nnpx taaruu init --dest .\nnpm install -g taaruu',
+          },
+        ],
+      },
+      {
         id: 'claude-plugin',
         title: { en: 'Claude Code Plugin Marketplace', fr: 'Claude Code Plugin Marketplace' },
         blocks: [

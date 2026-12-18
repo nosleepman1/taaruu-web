@@ -5,13 +5,13 @@ import { useTranslations } from 'next-intl';
 import { cn } from '@/shared/lib/cn';
 import { CopyCommandBar } from '@/shared/ui/copy-command-bar';
 
-type InstallTab = 'posix' | 'windows' | 'claude' | 'project';
+type InstallTab = 'posix' | 'windows' | 'claude' | 'npm';
 
 const INSTALL_COMMANDS: Record<InstallTab, string> = {
   posix: 'curl -fsSL https://taaruu.abdallahdiouf.xyz/install.sh | sh',
   windows: 'irm https://taaruu.abdallahdiouf.xyz/install.ps1 | iex',
   claude: '/plugin marketplace add nosleepman1/taaruu && /plugin install taaruu@taaruu',
-  project: 'taaruu init --profile frontend-nextjs --target both --dest .',
+  npm: 'npx taaruu doctor . && npx taaruu init --dest .',
 };
 
 export function HeroInstallTabs() {
@@ -22,7 +22,7 @@ export function HeroInstallTabs() {
     { id: 'posix', label: 'macOS / Linux' },
     { id: 'windows', label: 'Windows' },
     { id: 'claude', label: 'Claude Code' },
-    { id: 'project', label: 'Project CLI' },
+    { id: 'npm', label: 'npm / npx' },
   ];
 
   return (

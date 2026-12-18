@@ -22,6 +22,9 @@ test.describe('Landing page, i18n, and theme controls', () => {
 
     await page.getByRole('tab', { name: 'Claude Code' }).click();
     await expect(page.getByText('/plugin marketplace add nosleepman1/taaruu')).toBeVisible();
+
+    await page.getByRole('tab', { name: 'npm / npx' }).click();
+    await expect(page.getByText('npx taaruu doctor . && npx taaruu init --dest .')).toBeVisible();
   });
 
   test('switches locale EN -> FR and toggles theme dark <-> light', async ({ page }) => {

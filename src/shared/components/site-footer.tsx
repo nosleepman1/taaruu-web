@@ -76,6 +76,16 @@ export async function SiteFooter({ locale }: { readonly locale: AppLocale }) {
               </li>
               <li>
                 <a
+                  href="https://www.npmjs.com/package/taaruu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-mono text-xs hover:text-foreground"
+                >
+                  npm: taaruu
+                </a>
+              </li>
+              <li>
+                <a
                   href="https://github.com/nosleepman1/taaruu/releases/tag/v1.2.0"
                   target="_blank"
                   rel="noopener noreferrer"
