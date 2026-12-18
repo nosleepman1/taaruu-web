@@ -87,6 +87,12 @@ function gateBuild() {
   return 'Next.js production build succeeded';
 }
 
+function gateE2E() {
+  const output = runCommand('npm', ['run', 'test:e2e']);
+  const match = output.match(/(\d+\s+passed[^|\n]*)/i);
+  return match ? `Playwright E2E passed (${match[1].trim()})` : 'Playwright E2E suite passed';
+}
+
 function main() {
   const gates = [
     ['1. Taaruu Doctor Audit', gateTaaruuDoctor],
@@ -95,12 +101,13 @@ function main() {
     ['4. ESLint Verification', gateLint],
     ['5. EN/FR i18n Key Parity', gateI18nParity],
     ['6. Next.js Production Build', gateBuild],
+    ['7. Playwright E2E Suite', gateE2E],
   ];
 
   const startedAt = Date.now();
   let failed = false;
 
-  console.log('=== taaruu-web Self-Hosted / Local CI (6 Gates) ===\n');
+  console.log('=== taaruu-web Self-Hosted / Local CI (7 Gates) ===\n');
   for (const [label, fn] of gates) {
     const gateStart = Date.now();
     try {
@@ -119,7 +126,7 @@ function main() {
     process.exitCode = 1;
     return;
   }
-  console.log('CI Status: ALL 6 GATES PASSED');
+  console.log('CI Status: ALL 7 GATES PASSED');
 }
 
 main();
